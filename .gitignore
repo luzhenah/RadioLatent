@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs/
+*.tmp
+*.safetensors
+!pretrain_weights/radiolatent_coco.safetensors

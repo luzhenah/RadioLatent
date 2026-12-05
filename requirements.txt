@@ -1,0 +1,8 @@
+torch>=2.5,<3
+torchvision>=0.20,<1
+diffusers==0.35.2
+safetensors>=0.4.5,<1
+numpy>=1.26,<3
+Pillow>=10,<13
+scipy>=1.11,<2
+lpips==0.1.4
